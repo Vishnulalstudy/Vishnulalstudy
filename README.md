@@ -32,6 +32,20 @@ Before data, I spent **8+ years in financial services, accounts and payments, an
 
 ---
 
+### 🚋 Featured project: [How Riga Rides](https://github.com/Vishnulalstudy/riga-transport-analysis)
+
+SQL (DuckDB) + Python analysis of **15.7 million** Riga public transport e-ticket validations from Latvian open data, Nov 2025 vs Nov 2026.
+
+- Found that workday ridership fell **1.7%** year on year, while the raw monthly total looked flat, by building a **calendar of day types** (moved holidays, free-travel days).
+- Showed the **16:00 peak** beats the morning rush, trams are the only growing mode, and one tram line carries **10%** of all riders.
+- Spotted that a ±17% swing between two tram lines was a **network change, not a demand change** (combined: +1.3%).
+
+`SQL` · `DuckDB` · `pandas` · `matplotlib` · `data cleaning` · `data quality` · `data storytelling`
+
+<a href="https://github.com/Vishnulalstudy/riga-transport-analysis"><img src="https://raw.githubusercontent.com/Vishnulalstudy/riga-transport-analysis/main/images/02_hourly_profile.png" width="600" alt="Hourly ridership profile: two commuter peaks on workdays"></a>
+
+---
+
 ### 💼 What I'm working on
 
 - 📊 **Data Analyst Intern, Cemewe (Central Baltic Programme, EU project).** I build self-serve dashboards and KPI reports across 3+ community projects for 5+ stakeholder groups, and cut reporting time by **25%** by automating reporting steps.
